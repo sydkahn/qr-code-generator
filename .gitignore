@@ -34,5 +34,7 @@ Thumbs.db
 node_modules/
 package-lock.json
 
-# QR outputs
+# QR outputs (exclude generated QR codes, but keep screenshots)
 *.png
+!Screenshots/
+!Screenshots/**/*.png

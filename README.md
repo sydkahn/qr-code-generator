@@ -13,7 +13,9 @@ A desktop application that creates QR codes from plain text, website URLs, Wi-Fi
 
 ## Screenshots
 
-*(Add screenshots of the GUI here if desired)*
+| Main window | Wi-Fi setup | Contact setup |
+|-------------|-------------|---------------|
+| ![Main window](Screenshots/Screenshot%202026-12-02%20065111.png) | ![Wi-Fi screen](Screenshots/WiFi%20screen.png) | ![Contact screen](Screenshots/Address%20Screen.png) |
 
 ## Download
 
